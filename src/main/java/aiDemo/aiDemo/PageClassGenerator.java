@@ -40,6 +40,7 @@ public class PageClassGenerator {
             String locatorName = generateLocatorName(element);
 
             // ensure unique locator names
+            System.out.println("Generated locator name: " + locatorName);
             int counter = 1;
             String uniqueName = locatorName;
 
