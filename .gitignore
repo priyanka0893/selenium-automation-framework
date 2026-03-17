@@ -1,0 +1,29 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Build
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.project
+.settings/
+.classpath
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# TestNG reports
+test-output/
+
+# Selenium screenshots
+screenshots/
